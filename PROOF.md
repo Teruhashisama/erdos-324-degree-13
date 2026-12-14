@@ -38,7 +38,7 @@ for every gcd-one quadruple of nonzero integers with sum zero and no proper none
 
 **Proof.** A proper nonempty zero subsum can only have two terms: a singleton would be zero, as would the complementary singleton of a triple. For a quadruple with no cancelling pair, the point $[a_0:a_1:a_2:a_3]$ lies in $U$ and is off all three lines above. Apply the upper estimate at $\lambda=3+\varepsilon$ and exponentiate. $\square$
 
-The lower bound 3 for the limiting quality was already established by Browkin and Brzeziński in [Some remarks on the abc-conjecture (1994)](https://doi.org/10.1090/S0025-5718-1994-1218343-8). The adjective *sharp* refers to the limiting exponent, not a bound at exactly 3 with a uniform constant.
+The lower bound 3 for the limiting quality was already established by Browkin and Brzeziński in [Some remarks on the abc-conjecture (1994)](https://doi.org/10.1090/S0025-5718-1994-1218341-2). The adjective *sharp* refers to the limiting exponent, not a bound at exactly 3 with a uniform constant.
 
 ## 4. Fixing the degree at 13
 
